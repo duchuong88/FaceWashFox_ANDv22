@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "922617877734",
+    "firebase_url": "https://face-wash-fox-default-rtdb.firebaseio.com",
+    "project_id": "face-wash-fox",
+    "storage_bucket": "face-wash-fox.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922617877734:android:83d999a18bd73923d21727",
+        "android_client_info": {
+          "package_name": "vn.facewashfox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAicM3YPU-gtExb0w3MXZNvPo5cv7RHutA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
